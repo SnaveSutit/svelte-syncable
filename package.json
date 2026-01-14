@@ -1,0 +1,34 @@
+{
+	"name": "svelte-observable-store",
+	"version": "1.0.1",
+	"description": "",
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"files": [
+		"dist"
+	],
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/SnaveSutit/svelte-observable-store"
+	},
+	"author": {
+		"name": "SnaveSutit",
+		"email": "SnaveSutit@gmail.com",
+		"url": "https://snavesutit.github.io"
+	},
+	"scripts": {
+		"dev": "tsc --watch",
+		"build": "tsc",
+		"prepublishOnly": "yarn build"
+	},
+	"devDependencies": {
+		"@types/node": "^25.0.8",
+		"eslint": "^9.39.2",
+		"prettier": "^3.7.4",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.53.0"
+	},
+	"dependencies": {
+		"svelte": "^5.46.3"
+	}
+}
